@@ -1,5 +1,5 @@
 [project]
-name = "tse-sem1-bezier"
+name = "tse-sem"
 version = "1.0.0"
 description = "Orientation lifting and cubic Bezier tubes for SEM nanofiber webs"
 readme = "README.md"

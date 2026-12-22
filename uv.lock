@@ -419,7 +419,7 @@ wheels = [
 ]
 
 [[package]]
-name = "tse-sem1-bezier"
+name = "tse-sem"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
