@@ -1,0 +1,17 @@
+[project]
+name = "tse-sem1-bezier"
+version = "1.0.0"
+description = "Orientation lifting and cubic Bezier tubes for SEM nanofiber webs"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+# 버전을 바꾸면 결과가 달라진다(OpenCV 5.1 에서 확인). 논문 결과를 낸 버전으로 고정한다.
+dependencies = [
+    "matplotlib==3.11.0",
+    "numpy==2.4.6",
+    "opencv-python==4.13.0.92",
+    "polyscope==2.6.1",
+    "recordtype==1.4",
+    "scikit-image==0.26.0",
+    "scikit-learn==1.9.0",
+    "scipy==1.15.3",
+]
